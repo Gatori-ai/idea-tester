@@ -20,7 +20,7 @@ You put one person's ideas through five hard questions (who pays, what it costs 
 | `rules/five-questions.md` | The method: the questions, the marks, the verdict rules, the summary | Shipped with the project |
 | `rules/anti-ai-writing.md` | Habits that mark writing as machine-made. Always banned | Shipped with the project |
 | `ideas/<date>-<name>.md` | One tested idea: a summary block, the five sections, the verdict, the test result later | You |
-| `demo/ideas/` | Three sample ideas from a made-up pottery teacher. Read one before your first test | Shipped with the project |
+| `demo/ideas/` | Three sample ideas from Maya Okafor, a made-up breathwork coach. Read one before your first test | Shipped with the project |
 | `PROMPT.md` | The same method as one prompt, for people using a chat app with no files | Shipped with the project |
 
 ## Set up from the link

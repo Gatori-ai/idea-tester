@@ -9,7 +9,7 @@ Idea Tester puts any idea through five hard questions before it costs you a week
 
 It works on business ideas, offers, pivots, hires, big purchases and moves.
 
-<p align="center"><img src="assets/demo.png" alt="Three tested ideas for a sample pottery teacher: Open a second studio stamped PARK, Sell glaze kits online stamped SHRINK with its test due today, and A weekend wheel retreat stamped BUILD with its test result." width="100%"></p>
+<p align="center"><img src="assets/demo.png" alt="Three tested ideas for Maya Okafor, a made-up breathwork coach: Certify other breathwork coaches stamped PARK, A monthly breathwork membership stamped SHRINK with its test due today, and A retreat for Steady graduates stamped BUILD with its test result." width="100%"></p>
 
 | If you are | Start with |
 |---|---|
@@ -42,7 +42,7 @@ Each gets a mark: holds, cracks or unknown. The verdict follows rules you can re
 Each tested idea is one file in `ideas/`:
 
 ```
-ideas/2026-12-01-sell-glaze-kits-online.md
+ideas/2026-12-01-monthly-breathwork-membership.md
 ```
 
 It holds a summary block (the verdict, the five marks, the test and its date), a section for each question, and the verdict with the summary. When the test date passes, your assistant asks what happened, writes the result in, and updates the verdict if the evidence changes it.

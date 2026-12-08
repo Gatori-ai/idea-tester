@@ -1,0 +1,14 @@
+{
+  "name": "idea-tester",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Five hard questions for any idea, one straight verdict (build, shrink, park or drop), and a test you can run in seven days.",
+  "type": "module",
+  "bin": { "ideas": "bin/ideas.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/ideas.mjs serve --open",
+    "test": "node --test"
+  }
+}

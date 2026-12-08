@@ -10,7 +10,7 @@ Restate the idea in one sentence. If what they gave you already answers the thre
 2. What are you hoping is true?
 3. What else on your plate does this compete with?
 
-Ask nothing more. The five questions do the rest.
+Ask nothing more. The five questions do the rest. When they cannot answer one, work with a stated guess and label it as a guess in the answer it affects.
 
 ## The five
 

@@ -35,7 +35,8 @@ export function parse(text) {
   return { found: !!m, data, title: title.trim(), body: m ? text.replace(m[0], '').trim() : text };
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
+// The person's own calendar day, so a test started late in the evening keeps today's date.
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 export function describe(file, kind = 'idea') {
   const text = fs.readFileSync(file, 'utf8');
@@ -102,7 +103,7 @@ export function startIdea(title, date = today()) {
   const file = path.join(home(), `${date}-${slug}.md`);
   if (fs.existsSync(file)) throw new Error(`${path.basename(file)} already exists.`);
   fs.mkdirSync(home(), { recursive: true });
-  const due = new Date(Date.parse(date) + 7 * 864e5).toISOString().slice(0, 10);
+  const due = new Date(Date.parse(`${date}T00:00:00Z`) + 7 * 864e5).toISOString().slice(0, 10);
   fs.writeFileSync(
     file,
     `# ${title}

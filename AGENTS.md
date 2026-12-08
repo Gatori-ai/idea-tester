@@ -28,8 +28,8 @@ You put one person's ideas through five hard questions (who pays, what it costs 
 The person may give you only the address, github.com/Gatori-ai/idea-tester, and ask you to set it up. Do the setup yourself; they should never need to download or unzip anything.
 
 1. Check for Node 20 or later (`node --version`) and git (`git --version`). If Node is missing, say so in one line and offer to install it (from nodejs.org, or with their package manager). Go on after their yes. Without Node the tests still work; only the page needs it.
-2. Ask where they keep their projects, or use a folder named `Idea Tester` in their home folder. Clone into it: `git clone https://github.com/Gatori-ai/idea-tester.git "<folder>"`. Without git, download https://github.com/Gatori-ai/idea-tester/archive/refs/heads/main.zip and unpack it there yourself.
-3. Work from inside that folder from now on. Start the page in the background so it keeps running: `node bin/ideas.mjs serve --open`. Tell them the address it prints.
+2. Use the folder they name. If they named none, ask where they keep their projects, or use a folder named `Idea Tester` in their home folder. Clone into it: `git clone https://github.com/Gatori-ai/idea-tester.git "<folder>"`. Without git, download https://github.com/Gatori-ai/idea-tester/archive/refs/heads/main.zip and unpack it there yourself.
+3. Work from inside that folder from now on. Start the page in the background so it keeps running: `node bin/ideas.mjs serve --open` (leave out `--open` if they asked for no browser). Tell them the address it prints; when 4757 is taken it uses the next free port.
 4. Go on with "When the person starts a session".
 
 ## When the person starts a session
